@@ -1,0 +1,17 @@
+C:\Users\BENJIES\TruckMateIntegrationHub\src\TruckMate.Integration\bin\Debug\net8.0\TruckMate.Integration.deps.json
+C:\Users\BENJIES\TruckMateIntegrationHub\src\TruckMate.Integration\bin\Debug\net8.0\TruckMate.Integration.dll
+C:\Users\BENJIES\TruckMateIntegrationHub\src\TruckMate.Integration\bin\Debug\net8.0\TruckMate.Integration.pdb
+C:\Users\BENJIES\TruckMateIntegrationHub\src\TruckMate.Integration\bin\Debug\net8.0\TruckMate.Client.dll
+C:\Users\BENJIES\TruckMateIntegrationHub\src\TruckMate.Integration\bin\Debug\net8.0\TruckMate.Domain.dll
+C:\Users\BENJIES\TruckMateIntegrationHub\src\TruckMate.Integration\bin\Debug\net8.0\TruckMate.Domain.pdb
+C:\Users\BENJIES\TruckMateIntegrationHub\src\TruckMate.Integration\bin\Debug\net8.0\TruckMate.Client.pdb
+C:\Users\BENJIES\TruckMateIntegrationHub\src\TruckMate.Integration\obj\Debug\net8.0\TruckMate.Integration.csproj.AssemblyReference.cache
+C:\Users\BENJIES\TruckMateIntegrationHub\src\TruckMate.Integration\obj\Debug\net8.0\TruckMate.Integration.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\BENJIES\TruckMateIntegrationHub\src\TruckMate.Integration\obj\Debug\net8.0\TruckMate.Integration.AssemblyInfoInputs.cache
+C:\Users\BENJIES\TruckMateIntegrationHub\src\TruckMate.Integration\obj\Debug\net8.0\TruckMate.Integration.AssemblyInfo.cs
+C:\Users\BENJIES\TruckMateIntegrationHub\src\TruckMate.Integration\obj\Debug\net8.0\TruckMate.Integration.csproj.CoreCompileInputs.cache
+C:\Users\BENJIES\TruckMateIntegrationHub\src\TruckMate.Integration\obj\Debug\net8.0\TruckMat.8C2CED65.Up2Date
+C:\Users\BENJIES\TruckMateIntegrationHub\src\TruckMate.Integration\obj\Debug\net8.0\TruckMate.Integration.dll
+C:\Users\BENJIES\TruckMateIntegrationHub\src\TruckMate.Integration\obj\Debug\net8.0\refint\TruckMate.Integration.dll
+C:\Users\BENJIES\TruckMateIntegrationHub\src\TruckMate.Integration\obj\Debug\net8.0\TruckMate.Integration.pdb
+C:\Users\BENJIES\TruckMateIntegrationHub\src\TruckMate.Integration\obj\Debug\net8.0\ref\TruckMate.Integration.dll
